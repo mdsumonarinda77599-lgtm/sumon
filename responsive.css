@@ -1,0 +1,83 @@
+@media only screen and (max-width:290px) {
+    * {
+        margin: 0px;
+        padding: 0px;
+        border: 0px;
+
+    }
+
+    .owner-photo {
+        height: 190px !important;
+    }
+
+}
+
+@media only screen and (max-width:320px) {
+    .owner-photo {
+        height: 291px !important;
+    }
+
+}
+
+@media only screen and (max-width:350px) {
+    .owner-photo {
+        height: 180px !important;
+    }
+
+}
+
+@media only screen and (max-width:400px) {
+    .owner-photo {
+        height: 210px !important;
+    }
+
+}
+
+@media only screen and (max-width:430px) {
+    .owner-photo {
+        height: 220px !important;
+    }
+
+}
+
+@media only screen and (max-width:470px) {
+    .owner-photo {
+        height: 230px !important;
+    }
+
+}
+
+@media only screen and (max-width:500px) {
+    .owner-photo {
+        height: 240px !important;
+    }
+
+}
+
+@media only screen and (max-width:530px) {
+    .owner-photo {
+        height: 250px !important;
+    }
+
+}
+
+@media only screen and (max-width:560px) {
+    .owner-photo {
+        height: 260px !important;
+    }
+
+}
+
+@media only screen and (max-width:600px) {
+    .owner-photo {
+        height: 265px !important;
+    }
+
+}
+
+@media only screen and (max-width:640px) {
+    .owner-photo {
+        height: 270px !important;
+    }
+
+}
